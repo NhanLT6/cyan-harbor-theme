@@ -14,7 +14,11 @@ Ported from nebula-haze (tools/audit-contrast.py). Checks three categories:
 Exit 0 = all pairs pass.  Exit 1 = one or more fail.  Exit 2 = usage error.
 
 Run from repo root:
-    python tools/audit-contrast.py
+    python tools/audit-contrast.py                              # main scheme
+    python tools/audit-contrast.py ocean-harbor-deep-quiet.xml  # a variant
+
+EDITOR_BG / EDITOR_FG are read from the scheme's TEXT attribute, so variants
+with a different island color are checked against their own background.
 """
 
 import re
@@ -159,15 +163,24 @@ def parse_attributes(root: Element) -> dict[str, dict]:
 def main() -> None:
     try:
         repo_root = Path(__file__).resolve().parents[1]
-        xml_path = repo_root / "ocean-harbor.xml"
+        xml_name = sys.argv[1] if len(sys.argv) > 1 else "ocean-harbor.xml"
+        xml_path = repo_root / xml_name
         tree = ET.parse(xml_path)
     except FileNotFoundError:
-        print("ERROR: ocean-harbor.xml not found at repo root.")
+        print(f"ERROR: {xml_name} not found at repo root.")
         sys.exit(2)
 
     root   = tree.getroot()
     colors = parse_colors(root)
     attrs  = parse_attributes(root)
+
+    # Use the scheme's own island/text colors so variants are audited correctly.
+    text = attrs.get("TEXT") or {}
+    bg, fg = text.get("bg") or EDITOR_BG, text.get("fg") or EDITOR_FG
+    swap = {EDITOR_BG: bg, EDITOR_FG: fg}
+    implied_pairs = [(a, swap.get(b, b), t, n) for a, b, t, n in IMPLIED_PAIRS]
+    diff_pairs    = [(a, swap.get(b, b), t, n) for a, b, t, n in DIFF_PAIRS]
+    print(f"Auditing {xml_name}  (editor bg #{bg}, text #{fg})")
 
     issues: list[dict] = []
     passes = 0
@@ -187,7 +200,7 @@ def main() -> None:
             passes += 1
 
     # Category 2: implied pairs from <colors>
-    for bg_token, fg_val, threshold, note in IMPLIED_PAIRS:
+    for bg_token, fg_val, threshold, note in implied_pairs:
         bg_hex = colors.get(bg_token)
         if bg_hex is None:
             continue
@@ -203,7 +216,7 @@ def main() -> None:
             passes += 1
 
     # Category 3: diff backgrounds vs editor/syntax foregrounds
-    for attr_token, fg_spec, threshold, note in DIFF_PAIRS:
+    for attr_token, fg_spec, threshold, note in diff_pairs:
         bg_hex = (attrs.get(attr_token) or {}).get("bg")
         if bg_hex is None:
             continue
