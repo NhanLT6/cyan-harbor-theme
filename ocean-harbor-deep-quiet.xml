@@ -1034,7 +1034,7 @@
     </option>
     <option name="INLINE_PROMPT">
       <value>
-        <option name="FOREGROUND" value="9688" />
+        <option name="FOREGROUND" value="80cbc4" />
       </value>
     </option>
     <option name="INLINE_PROMPT_PROGRESS_DARK">
