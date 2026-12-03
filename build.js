@@ -48,6 +48,10 @@ console.log('  ✓ Added ocean-harbor.xml');
 archive.file('ocean-harbor.theme.json', { name: 'ocean-harbor.theme.json' });
 console.log('  ✓ Added ocean-harbor.theme.json');
 
+archive.file('ocean-harbor-deep-quiet.xml', { name: 'ocean-harbor-deep-quiet.xml' });
+archive.file('ocean-harbor-deep-quiet.theme.json', { name: 'ocean-harbor-deep-quiet.theme.json' });
+console.log('  ✓ Added Deep Quiet variant');
+
 // Finalize the archive
 output.on('close', () => {
   console.log(`\n✅ Theme JAR created successfully!`);
