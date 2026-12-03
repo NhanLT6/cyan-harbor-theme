@@ -231,36 +231,6 @@
         <option name="ERROR_STRIPE_COLOR" value="dbdbdb" />
       </value>
     </option>
-    <option name="BRACKET_LEVEL_0">
-      <value>
-        <option name="FOREGROUND" value="3498db" />
-      </value>
-    </option>
-    <option name="BRACKET_LEVEL_1">
-      <value>
-        <option name="FOREGROUND" value="e74c3c" />
-      </value>
-    </option>
-    <option name="BRACKET_LEVEL_2">
-      <value>
-        <option name="FOREGROUND" value="9b59b6" />
-      </value>
-    </option>
-    <option name="BRACKET_LEVEL_3">
-      <value>
-        <option name="FOREGROUND" value="1abc9c" />
-      </value>
-    </option>
-    <option name="BRACKET_LEVEL_4">
-      <value>
-        <option name="FOREGROUND" value="f39c12" />
-      </value>
-    </option>
-    <option name="BRACKET_LEVEL_5">
-      <value>
-        <option name="FOREGROUND" value="e67e22" />
-      </value>
-    </option>
     <option name="BREADCRUMBS_CURRENT">
       <value>
         <option name="FOREGROUND" value="ffffff" />
@@ -295,11 +265,6 @@
         <option name="FOREGROUND" value="9c88" />
         <option name="EFFECT_COLOR" value="9c88" />
         <option name="EFFECT_TYPE" value="1" />
-      </value>
-    </option>
-    <option name="CLASS_REFERENCE">
-      <value>
-        <option name="FOREGROUND" value="66CCC2" />
       </value>
     </option>
     <option name="CODE_LENS_BORDER_COLOR">
@@ -1047,11 +1012,6 @@
         <option name="FOREGROUND" value="a8d7d1" />
       </value>
     </option>
-    <option name="IVAR">
-      <value>
-        <option name="FOREGROUND" value="9373a5" />
-      </value>
-    </option>
     <option name="JS.CONSOLE">
       <value>
         <option name="FOREGROUND" value="EEE3A2" />
@@ -1214,11 +1174,6 @@
     <option name="List/map to object conversion">
       <value>
         <option name="FOREGROUND" value="66CCC2" />
-      </value>
-    </option>
-    <option name="MACRONAME">
-      <value>
-        <option name="FOREGROUND" value="908b25" />
       </value>
     </option>
     <option name="MARKDOWN.AUTO_LINK">
@@ -1491,11 +1446,6 @@
     <option name="PROPERTIES.KEY" baseAttributes="DEFAULT_KEYWORD" />
     <option name="PROPERTIES.KEY_VALUE_SEPARATOR" baseAttributes="DEFAULT_OPERATION_SIGN" />
     <option name="PROPERTIES.VALID_STRING_ESCAPE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE" />
-    <option name="PROTOCOL_REFERENCE">
-      <value>
-        <option name="FOREGROUND" value="219598" />
-      </value>
-    </option>
     <option name="QUTE_BACKGROUND">
       <value />
     </option>
