@@ -92,8 +92,8 @@
     <option name="INLINE_REFACTORING_SETTINGS_DEFAULT" value="25333B" />
     <option name="INLINE_REFACTORING_SETTINGS_FOCUSED" value="546E7A" />
     <option name="INLINE_REFACTORING_SETTINGS_HOVERED" value="314549" />
-    <option name="LINE_NUMBERS_COLOR" value="4C6472" />
-    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="5C798A" />
+    <option name="LINE_NUMBERS_COLOR" value="7390a0" />
+    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="a3b8c4" />
     <option name="LOOKUP_COLOR" value="2a3f44" />
     <option name="METHOD_SEPARATORS_COLOR" value="2E3C43" />
     <option name="MODIFIED_LINES_COLOR" value="CDB790" />
@@ -769,20 +769,20 @@
     </option>
     <option name="DIFF_DELETED">
       <value>
-        <option name="BACKGROUND" value="41454b" />
-        <option name="ERROR_STRIPE_COLOR" value="656e76" />
+        <option name="BACKGROUND" value="6f3e40" />
+        <option name="ERROR_STRIPE_COLOR" value="b35a5f" />
       </value>
     </option>
     <option name="DIFF_INSERTED">
       <value>
-        <option name="BACKGROUND" value="264b33" />
-        <option name="ERROR_STRIPE_COLOR" value="447152" />
+        <option name="BACKGROUND" value="27563a" />
+        <option name="ERROR_STRIPE_COLOR" value="4f9a62" />
       </value>
     </option>
     <option name="DIFF_MODIFIED">
       <value>
-        <option name="BACKGROUND" value="12404b" />
-        <option name="ERROR_STRIPE_COLOR" value="43698d" />
+        <option name="BACKGROUND" value="1e4a56" />
+        <option name="ERROR_STRIPE_COLOR" value="3d8aa3" />
       </value>
     </option>
     <option name="DOC_TIPS_SHORTCUT">
