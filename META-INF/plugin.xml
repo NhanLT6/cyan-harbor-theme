@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>com.nhan.ocean-harbor</id>
   <name>Ocean Harbor</name>
-  <version>1.3.1</version>
+  <version>1.3.2</version>
   <vendor email="letrongnhan1306@gmail.com">Nhan Le</vendor>
 
   <description><![CDATA[
@@ -18,6 +18,7 @@
 
   <change-notes><![CDATA[
     <ul>
+      <li>v1.3.2: Remaining Islands blues (tool window and tree selection, selected toolbar toggles, links, completion matches, Got It popups) moved to the theme teal; checkbox and radio icons ship as bundled teal SVGs so trees (e.g. the Commit panel) match too</li>
       <li>v1.3.1: Islands-style active editor tab as a soft teal fill with no outline; checkboxes and toggles use the same muted teal as the default button instead of Material #009688</li>
       <li>v1.3: New Deep Quiet variant: a slightly deeper island (#222E36), accents ~18% more saturated, upright keywords. Ships alongside the original Ocean Harbor.</li>
       <li>v1.2.1: Softened the tier-4 dim — the first pass dropped instance fields and locals below the plain-text foreground, which read as IDE "unused symbol" greying rather than hierarchy</li>

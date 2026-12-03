@@ -52,6 +52,10 @@ archive.file('ocean-harbor-deep-quiet.xml', { name: 'ocean-harbor-deep-quiet.xml
 archive.file('ocean-harbor-deep-quiet.theme.json', { name: 'ocean-harbor-deep-quiet.theme.json' });
 console.log('  ✓ Added Deep Quiet variant');
 
+// Bundled checkbox/radio icons (theme.json "icons" maps the platform paths here)
+archive.directory('icons/', 'icons');
+console.log('  ✓ Added icons/');
+
 // Finalize the archive
 output.on('close', () => {
   console.log(`\n✅ Theme JAR created successfully!`);
